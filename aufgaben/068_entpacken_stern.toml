@@ -1,0 +1,12 @@
+id = "entpacken_stern"
+titel = "Entpacken mit *"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    a, *b, c = [1, 2, 3, 4, 5]
+    print(b)
+'''
+optionen = ["[2, 3, 4]", "2", "[2, 3, 4, 5]", "ValueError"]
+richtig = 1
+erklaerung = "a bekommt das erste, c das letzte Element. *b sammelt den Rest als Liste."

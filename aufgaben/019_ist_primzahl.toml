@@ -1,0 +1,32 @@
+id = "ist_primzahl"
+titel = "Primzahltest"
+typ = "code"
+beschreibung = '''
+Schreibe ist_primzahl(n), das True zurückgibt, wenn n eine Primzahl ist, sonst False.
+Zahlen kleiner als 2 sind keine Primzahlen. Ein Test prüft eine sehr große Zahl.
+'''
+vorlage = '''
+def ist_primzahl(n):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Du musst Teiler nur bis zur Wurzel von n prüfen."
+tests = [
+  { aufruf = "ist_primzahl(2)", erwartet = "True" },
+  { aufruf = "ist_primzahl(1)", erwartet = "False" },
+  { aufruf = "ist_primzahl(17)", erwartet = "True" },
+  { aufruf = "ist_primzahl(21)", erwartet = "False" },
+  { aufruf = "ist_primzahl(0)", erwartet = "False" },
+  { aufruf = "ist_primzahl(1_000_000_007)", erwartet = "True", versteckt = true },
+]
+musterloesung = '''
+def ist_primzahl(n):
+    if n < 2:
+        return False
+    i = 2
+    while i * i <= n:
+        if n % i == 0:
+            return False
+        i += 1
+    return True
+'''

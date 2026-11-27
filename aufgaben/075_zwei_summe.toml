@@ -1,0 +1,29 @@
+id = "zwei_summe"
+titel = "Zwei Zahlen mit Zielsumme"
+typ = "code"
+beschreibung = '''
+Schreibe zwei_summe(zahlen, ziel), das ein Tupel (i, j) mit i < j zurückgibt, sodass
+zahlen[i] + zahlen[j] == ziel. Gibt es kein solches Paar, kommt None heraus.
+In den Tests gibt es höchstens ein passendes Paar. Ein versteckter Test hat 100 000 Zahlen.
+'''
+vorlage = '''
+def zwei_summe(zahlen, ziel):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Zwei verschachtelte Schleifen sind zu langsam. Merke dir in einem dict, an welchem Index du welche Zahl gesehen hast."
+tests = [
+  { aufruf = "zwei_summe([2, 7, 11, 15], 9)", erwartet = "(0, 1)" },
+  { aufruf = "zwei_summe([3, 2, 4], 6)", erwartet = "(1, 2)" },
+  { aufruf = "zwei_summe([1, 2], 10)", erwartet = "None" },
+  { aufruf = "zwei_summe(list(range(100000)), 199997)", erwartet = "(99998, 99999)", versteckt = true },
+]
+musterloesung = '''
+def zwei_summe(zahlen, ziel):
+    gesehen = {}
+    for j, z in enumerate(zahlen):
+        if ziel - z in gesehen:
+            return (gesehen[ziel - z], j)
+        gesehen[z] = j
+    return None
+'''

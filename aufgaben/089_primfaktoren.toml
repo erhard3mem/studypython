@@ -1,0 +1,32 @@
+id = "primfaktoren"
+titel = "Primfaktorzerlegung"
+typ = "code"
+beschreibung = '''
+Schreibe primfaktoren(n), das die Primfaktoren von n (n >= 2) aufsteigend als Liste zurückgibt,
+mehrfache Faktoren mehrfach. Beispiel: 12 -> [2, 2, 3]. Ein Test hat eine zwölfstellige Zahl.
+'''
+vorlage = '''
+def primfaktoren(n):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Teile n so oft wie möglich durch 2, dann durch 3 usw. Hör auf, wenn teiler * teiler > n."
+tests = [
+  { aufruf = "primfaktoren(12)", erwartet = "[2, 2, 3]" },
+  { aufruf = "primfaktoren(13)", erwartet = "[13]" },
+  { aufruf = "primfaktoren(360)", erwartet = "[2, 2, 2, 3, 3, 5]" },
+  { aufruf = "primfaktoren(600851475143)", erwartet = "[71, 839, 1471, 6857]", versteckt = true },
+]
+musterloesung = '''
+def primfaktoren(n):
+    faktoren = []
+    t = 2
+    while t * t <= n:
+        while n % t == 0:
+            faktoren.append(t)
+            n //= t
+        t += 1
+    if n > 1:
+        faktoren.append(n)
+    return faktoren
+'''

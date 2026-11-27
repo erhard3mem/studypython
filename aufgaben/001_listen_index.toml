@@ -1,0 +1,12 @@
+id = "listen_index"
+titel = "Negativer Listenindex"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    zahlen = [10, 20, 30, 40]
+    print(zahlen[-2])
+'''
+optionen = ["20", "30", "40", "IndexError"]
+richtig = 2
+erklaerung = "Negative Indizes zählen von hinten: -1 ist das letzte Element, -2 das vorletzte."

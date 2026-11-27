@@ -1,0 +1,23 @@
+id = "gerade_zahlen"
+titel = "Gerade Zahlen filtern"
+typ = "code"
+beschreibung = '''
+Schreibe gerade_zahlen(zahlen), das eine neue Liste mit allen geraden Zahlen zurückgibt.
+Die Reihenfolge bleibt erhalten.
+'''
+vorlage = '''
+def gerade_zahlen(zahlen):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Eine Zahl ist gerade, wenn zahl % 2 == 0."
+tests = [
+  { aufruf = "gerade_zahlen([1, 2, 3, 4])", erwartet = "[2, 4]" },
+  { aufruf = "gerade_zahlen([])", erwartet = "[]" },
+  { aufruf = "gerade_zahlen([-2, -1, 0])", erwartet = "[-2, 0]" },
+  { aufruf = "gerade_zahlen([1, 3, 5])", erwartet = "[]", versteckt = true },
+]
+musterloesung = '''
+def gerade_zahlen(zahlen):
+    return [z for z in zahlen if z % 2 == 0]
+'''

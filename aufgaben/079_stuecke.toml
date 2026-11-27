@@ -1,0 +1,23 @@
+id = "stuecke"
+titel = "Liste in Stücke teilen"
+typ = "code"
+beschreibung = '''
+Schreibe in_stuecke(liste, groesse), das die Liste in Teillisten der angegebenen Größe zerlegt.
+Das letzte Stück darf kürzer sein. Beispiel: in_stuecke([1, 2, 3, 4, 5], 2) -> [[1, 2], [3, 4], [5]]
+'''
+vorlage = '''
+def in_stuecke(liste, groesse):
+    # Dein Code hier
+    pass
+'''
+hinweis = "range(0, len(liste), groesse) liefert die Startindizes."
+tests = [
+  { aufruf = "in_stuecke([1, 2, 3, 4, 5], 2)", erwartet = "[[1, 2], [3, 4], [5]]" },
+  { aufruf = "in_stuecke([], 3)", erwartet = "[]" },
+  { aufruf = "in_stuecke([1, 2, 3], 3)", erwartet = "[[1, 2, 3]]" },
+  { aufruf = "in_stuecke([1, 2, 3], 5)", erwartet = "[[1, 2, 3]]", versteckt = true },
+]
+musterloesung = '''
+def in_stuecke(liste, groesse):
+    return [liste[i:i + groesse] for i in range(0, len(liste), groesse)]
+'''

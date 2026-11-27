@@ -1,0 +1,13 @@
+id = "liste_mal_liste"
+titel = "Verschachtelte Liste mit *"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    gitter = [[0] * 2] * 2
+    gitter[0][0] = 1
+    print(gitter)
+'''
+optionen = ["[[1, 0], [0, 0]]", "[[1, 0], [1, 0]]", "[[1, 1], [0, 0]]", "TypeError"]
+richtig = 2
+erklaerung = "Das äußere * kopiert nur die Referenz. Beide Zeilen sind dieselbe Liste. Richtig wäre [[0] * 2 for _ in range(2)]."

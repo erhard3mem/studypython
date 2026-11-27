@@ -1,0 +1,26 @@
+id = "quersumme"
+titel = "Quersumme"
+typ = "code"
+beschreibung = '''
+Schreibe quersumme(n), das die Summe der Ziffern einer nicht-negativen ganzen Zahl zurückgibt.
+'''
+vorlage = '''
+def quersumme(n):
+    # Dein Code hier
+    pass
+'''
+hinweis = "n % 10 liefert die letzte Ziffer, n // 10 entfernt sie."
+tests = [
+  { aufruf = "quersumme(123)", erwartet = "6" },
+  { aufruf = "quersumme(0)", erwartet = "0" },
+  { aufruf = "quersumme(9999)", erwartet = "36" },
+  { aufruf = "quersumme(10**100)", erwartet = "1", versteckt = true },
+]
+musterloesung = '''
+def quersumme(n):
+    summe = 0
+    while n:
+        summe += n % 10
+        n //= 10
+    return summe
+'''

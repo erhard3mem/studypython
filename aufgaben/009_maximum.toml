@@ -1,0 +1,27 @@
+id = "maximum"
+titel = "Größte Zahl finden"
+typ = "code"
+beschreibung = '''
+Schreibe maximum(zahlen), das die größte Zahl einer Liste zurückgibt.
+Benutze NICHT die eingebaute Funktion max(). Die Liste ist nie leer.
+'''
+vorlage = '''
+def maximum(zahlen):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Merke dir die bisher größte Zahl und vergleiche jede weitere damit."
+tests = [
+  { aufruf = "maximum([3, 7, 2])", erwartet = "7" },
+  { aufruf = "maximum([-5, -2, -9])", erwartet = "-2" },
+  { aufruf = "maximum([4])", erwartet = "4" },
+  { aufruf = "maximum(list(range(10000)) + [-1])", erwartet = "9999", versteckt = true },
+]
+musterloesung = '''
+def maximum(zahlen):
+    groesste = zahlen[0]
+    for z in zahlen[1:]:
+        if z > groesste:
+            groesste = z
+    return groesste
+'''

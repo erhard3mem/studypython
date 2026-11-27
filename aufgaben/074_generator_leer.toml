@@ -1,0 +1,12 @@
+id = "generator_leer"
+titel = "Generator zweimal benutzen"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    g = (x * 2 for x in range(3))
+    print(sum(g), sum(g))
+'''
+optionen = ["6 6", "6 0", "0 6", "TypeError"]
+richtig = 2
+erklaerung = "Ein Generator kann nur einmal durchlaufen werden. Beim zweiten sum() ist er erschöpft."

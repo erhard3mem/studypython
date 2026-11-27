@@ -1,0 +1,24 @@
+id = "matrix_mult"
+titel = "Matrizen multiplizieren"
+typ = "code"
+beschreibung = '''
+Schreibe matrix_multiplikation(a, b), das zwei Matrizen multipliziert.
+Die Spaltenzahl von a ist immer gleich der Zeilenzahl von b.
+'''
+vorlage = '''
+def matrix_multiplikation(a, b):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Eintrag (i, j) = Summe über k von a[i][k] * b[k][j]."
+tests = [
+  { aufruf = "matrix_multiplikation([[1, 2], [3, 4]], [[5, 6], [7, 8]])", erwartet = "[[19, 22], [43, 50]]" },
+  { aufruf = "matrix_multiplikation([[1, 0], [0, 1]], [[9, 8], [7, 6]])", erwartet = "[[9, 8], [7, 6]]" },
+  { aufruf = "matrix_multiplikation([[1, 2, 3]], [[1], [2], [3]])", erwartet = "[[14]]" },
+  { aufruf = "matrix_multiplikation([[2]], [[3]])", erwartet = "[[6]]", versteckt = true },
+]
+musterloesung = '''
+def matrix_multiplikation(a, b):
+    return [[sum(a[i][k] * b[k][j] for k in range(len(b))) for j in range(len(b[0]))]
+            for i in range(len(a))]
+'''

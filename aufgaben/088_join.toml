@@ -1,0 +1,11 @@
+id = "join"
+titel = "join"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    print("-".join(["a", "b", "c"]))
+'''
+optionen = ["a-b-c", "-a-b-c-", "['a', 'b', 'c']", "abc"]
+richtig = 1
+erklaerung = "join setzt den Trenner nur zwischen die Elemente."

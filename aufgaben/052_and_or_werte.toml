@@ -1,0 +1,11 @@
+id = "and_or_werte"
+titel = "Rückgabewert von and/or"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    print(0 or "leer", 3 and 4)
+'''
+optionen = ["leer 4", "True True", "0 3", "False 4"]
+richtig = 1
+erklaerung = "or gibt den ersten wahren Operanden zurück, and den ersten falschen oder sonst den letzten. Ergebnis sind die Werte selbst, nicht True/False."

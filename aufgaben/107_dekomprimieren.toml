@@ -1,0 +1,26 @@
+id = "dekomprimieren"
+titel = "Text dekomprimieren"
+typ = "code"
+beschreibung = '''
+Schreibe dekomprimieren(text), das die Umkehrung von komprimieren ist:
+"a3b1c2" -> "aaabcc". Anzahlen können mehrstellig sein ("z12").
+'''
+vorlage = '''
+def dekomprimieren(text):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Lies ein Zeichen, dann so lange Ziffern, wie welche kommen. Alternativ: re.findall."
+tests = [
+  { aufruf = "dekomprimieren(\"a3b1c2\")", erwartet = "\"aaabcc\"" },
+  { aufruf = "dekomprimieren(\"\")", erwartet = "\"\"" },
+  { aufruf = "dekomprimieren(\"z12\")", erwartet = "\"zzzzzzzzzzzz\"" },
+  { aufruf = "dekomprimieren(\"x1y10\")", erwartet = "\"x\" + \"y\" * 10", versteckt = true },
+]
+musterloesung = '''
+import re
+
+
+def dekomprimieren(text):
+    return "".join(zeichen * int(anzahl) for zeichen, anzahl in re.findall(r"(\D)(\d+)", text))
+'''

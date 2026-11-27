@@ -1,0 +1,21 @@
+id = "primzahlen"
+titel = "Primzahlen zählen (mit Zeitlimit)"
+typ = "code"
+beschreibung = '''
+Schreibe eine Funktion anzahl_primzahlen(n), die zurückgibt, wie viele
+Primzahlen kleiner oder gleich n es gibt.
+
+Achtung: Ein Test verwendet n = 2 000 000 und hat ein Zeitlimit von
+2 Sekunden. Ein naiver Ansatz ist dafür zu langsam.
+'''
+vorlage = '''def anzahl_primzahlen(n):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Suche nach dem 'Sieb des Eratosthenes'."
+tests = [
+  { aufruf = 'anzahl_primzahlen(10)', erwartet = '4' },
+  { aufruf = 'anzahl_primzahlen(1)', erwartet = '0' },
+  { aufruf = 'anzahl_primzahlen(100)', erwartet = '25' },
+  { aufruf = 'anzahl_primzahlen(2_000_000)', erwartet = '148933' },
+]

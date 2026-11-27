@@ -1,0 +1,25 @@
+id = "isogramm"
+titel = "Isogramm"
+typ = "code"
+beschreibung = '''
+Schreibe ist_isogramm(wort), das True zurückgibt, wenn kein Buchstabe mehrfach vorkommt.
+Groß-/Kleinschreibung spielt keine Rolle, Bindestriche und Leerzeichen werden ignoriert.
+'''
+vorlage = '''
+def ist_isogramm(wort):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Vergleiche die Anzahl der Buchstaben mit der Größe des sets der Buchstaben."
+tests = [
+  { aufruf = "ist_isogramm(\"Python\")", erwartet = "True" },
+  { aufruf = "ist_isogramm(\"Hallo\")", erwartet = "False" },
+  { aufruf = "ist_isogramm(\"Aa\")", erwartet = "False" },
+  { aufruf = "ist_isogramm(\"\")", erwartet = "True" },
+  { aufruf = "ist_isogramm(\"six-year-old\")", erwartet = "True", versteckt = true },
+]
+musterloesung = '''
+def ist_isogramm(wort):
+    buchstaben = [c for c in wort.lower() if c not in "- "]
+    return len(buchstaben) == len(set(buchstaben))
+'''

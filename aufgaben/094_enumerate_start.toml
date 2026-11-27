@@ -1,0 +1,11 @@
+id = "enumerate_start"
+titel = "enumerate mit start"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    print(list(enumerate("xy", start=1)))
+'''
+optionen = ["[(0, 'x'), (1, 'y')]", "[(1, 'x'), (2, 'y')]", "[('x', 1), ('y', 2)]", "[1, 2]"]
+richtig = 2
+erklaerung = "enumerate liefert Paare (Zähler, Element). start legt den ersten Zählerwert fest."

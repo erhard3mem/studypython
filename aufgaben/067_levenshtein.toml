@@ -1,0 +1,31 @@
+id = "levenshtein"
+titel = "Editierdistanz"
+typ = "code"
+beschreibung = '''
+Schreibe levenshtein(a, b), das die minimale Anzahl an Einfügungen, Löschungen und Ersetzungen
+von Zeichen zurückgibt, um a in b umzuwandeln. Ein versteckter Test hat Texte mit 300 Zeichen.
+'''
+vorlage = '''
+def levenshtein(a, b):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Dynamische Programmierung: Tabelle d[i][j] = Distanz der ersten i Zeichen von a zu den ersten j Zeichen von b."
+tests = [
+  { aufruf = "levenshtein(\"kitten\", \"sitting\")", erwartet = "3" },
+  { aufruf = "levenshtein(\"\", \"\")", erwartet = "0" },
+  { aufruf = "levenshtein(\"abc\", \"\")", erwartet = "3" },
+  { aufruf = "levenshtein(\"flaw\", \"lawn\")", erwartet = "2" },
+  { aufruf = "levenshtein(\"Haus\", \"Maus\")", erwartet = "1" },
+  { aufruf = "levenshtein(\"a\" * 300, \"b\" * 300)", erwartet = "300", versteckt = true },
+]
+musterloesung = '''
+def levenshtein(a, b):
+    vorher = list(range(len(b) + 1))
+    for i, ca in enumerate(a, 1):
+        aktuell = [i]
+        for j, cb in enumerate(b, 1):
+            aktuell.append(min(vorher[j] + 1, aktuell[j - 1] + 1, vorher[j - 1] + (ca != cb)))
+        vorher = aktuell
+    return vorher[-1]
+'''

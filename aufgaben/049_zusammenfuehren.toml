@@ -1,0 +1,32 @@
+id = "zusammenfuehren"
+titel = "Sortierte Listen zusammenführen"
+typ = "code"
+beschreibung = '''
+Schreibe zusammenfuehren(a, b), das zwei sortierte Listen zu einer sortierten Liste zusammenführt.
+Benutze NICHT sorted() oder sort(). Ein versteckter Test hat 200 000 Elemente.
+'''
+vorlage = '''
+def zusammenfuehren(a, b):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Zwei Zeiger i und j: nimm jeweils das kleinere der beiden vorderen Elemente."
+tests = [
+  { aufruf = "zusammenfuehren([1, 4, 7], [2, 3, 8])", erwartet = "[1, 2, 3, 4, 7, 8]" },
+  { aufruf = "zusammenfuehren([], [1, 2])", erwartet = "[1, 2]" },
+  { aufruf = "zusammenfuehren([1, 1], [1])", erwartet = "[1, 1, 1]" },
+  { aufruf = "zusammenfuehren(list(range(0, 200000, 2)), list(range(1, 200000, 2)))", erwartet = "list(range(200000))", versteckt = true },
+]
+musterloesung = '''
+def zusammenfuehren(a, b):
+    i = j = 0
+    ergebnis = []
+    while i < len(a) and j < len(b):
+        if a[i] <= b[j]:
+            ergebnis.append(a[i])
+            i += 1
+        else:
+            ergebnis.append(b[j])
+            j += 1
+    return ergebnis + a[i:] + b[j:]
+'''

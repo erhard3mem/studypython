@@ -1,0 +1,22 @@
+id = "dict_umkehren"
+titel = "dict umkehren"
+typ = "code"
+beschreibung = '''
+Schreibe dict_umkehren(d), das ein neues dict zurückgibt, in dem Schlüssel und Werte vertauscht sind.
+Alle Werte sind verschieden.
+'''
+vorlage = '''
+def dict_umkehren(d):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Eine dict-Comprehension über d.items()."
+tests = [
+  { aufruf = "dict_umkehren({\"a\": 1, \"b\": 2})", erwartet = "{1: \"a\", 2: \"b\"}" },
+  { aufruf = "dict_umkehren({})", erwartet = "{}" },
+  { aufruf = "dict_umkehren({\"x\": \"y\"})", erwartet = "{\"y\": \"x\"}", versteckt = true },
+]
+musterloesung = '''
+def dict_umkehren(d):
+    return {wert: schluessel for schluessel, wert in d.items()}
+'''

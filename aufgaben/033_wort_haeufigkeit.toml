@@ -1,0 +1,26 @@
+id = "wort_haeufigkeit"
+titel = "Wörter zählen"
+typ = "code"
+beschreibung = '''
+Schreibe wort_haeufigkeit(text), das ein dict zurückgibt: Wort -> Anzahl.
+Wörter werden an Leerzeichen getrennt und klein geschrieben gezählt.
+'''
+vorlage = '''
+def wort_haeufigkeit(text):
+    # Dein Code hier
+    pass
+'''
+hinweis = "text.lower().split() und dict.get(wort, 0) + 1."
+tests = [
+  { aufruf = "wort_haeufigkeit(\"a b a\")", erwartet = "{\"a\": 2, \"b\": 1}" },
+  { aufruf = "wort_haeufigkeit(\"Hund hund HUND\")", erwartet = "{\"hund\": 3}" },
+  { aufruf = "wort_haeufigkeit(\"\")", erwartet = "{}" },
+  { aufruf = "wort_haeufigkeit(\"eins zwei drei zwei\")", erwartet = "{\"eins\": 1, \"zwei\": 2, \"drei\": 1}", versteckt = true },
+]
+musterloesung = '''
+def wort_haeufigkeit(text):
+    zaehler = {}
+    for wort in text.lower().split():
+        zaehler[wort] = zaehler.get(wort, 0) + 1
+    return zaehler
+'''

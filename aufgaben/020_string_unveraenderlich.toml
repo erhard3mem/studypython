@@ -1,0 +1,13 @@
+id = "string_unveraenderlich"
+titel = "Strings ändern"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    s = "hallo"
+    s[0] = "H"
+    print(s)
+'''
+optionen = ["Hallo", "hallo", "TypeError", "IndexError"]
+richtig = 3
+erklaerung = "Strings sind unveränderlich. Erzeuge einen neuen String, z. B. \"H\" + s[1:]."

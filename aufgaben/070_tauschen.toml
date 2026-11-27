@@ -1,0 +1,13 @@
+id = "tauschen"
+titel = "Werte tauschen"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    a, b = 1, 2
+    a, b = b, a
+    print(a, b)
+'''
+optionen = ["1 2", "2 1", "2 2", "1 1"]
+richtig = 2
+erklaerung = "Die rechte Seite wird zuerst vollständig ausgewertet (zum Tupel (2, 1)) und dann verteilt."

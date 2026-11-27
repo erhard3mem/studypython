@@ -1,0 +1,7 @@
+id = "wahrheitswert"
+titel = "Wahrheitswerte"
+typ = "auswahl"
+frage = "Welcher dieser Werte ist in Python bei if-Abfragen wahr (truthy)?"
+optionen = ["0", "\"\" (leerer String)", "[0]", "None"]
+richtig = 3
+erklaerung = "[0] ist eine Liste mit einem Element und damit nicht leer, also wahr. 0, \"\" und None sind falsch."

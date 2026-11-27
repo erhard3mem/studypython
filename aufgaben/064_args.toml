@@ -1,0 +1,14 @@
+id = "args"
+titel = "*args"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    def f(*args):
+        return len(args)
+
+    print(f(1, [2, 3], "ab"))
+'''
+optionen = ["3", "5", "1", "TypeError"]
+richtig = 1
+erklaerung = "*args sammelt alle Positionsargumente in einem Tupel. Es sind drei Argumente, egal was sie enthalten."

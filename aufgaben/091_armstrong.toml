@@ -1,0 +1,26 @@
+id = "armstrong"
+titel = "Armstrong-Zahlen"
+typ = "code"
+beschreibung = '''
+Schreibe ist_armstrong(n), das True zurückgibt, wenn n gleich der Summe seiner Ziffern ist,
+jede hoch die Anzahl der Ziffern. Beispiel: 153 = 1**3 + 5**3 + 3**3.
+'''
+vorlage = '''
+def ist_armstrong(n):
+    # Dein Code hier
+    pass
+'''
+hinweis = "str(n) liefert die Ziffern und len(str(n)) ihre Anzahl."
+tests = [
+  { aufruf = "ist_armstrong(153)", erwartet = "True" },
+  { aufruf = "ist_armstrong(370)", erwartet = "True" },
+  { aufruf = "ist_armstrong(10)", erwartet = "False" },
+  { aufruf = "ist_armstrong(9)", erwartet = "True" },
+  { aufruf = "ist_armstrong(100)", erwartet = "False" },
+  { aufruf = "ist_armstrong(9474)", erwartet = "True", versteckt = true },
+]
+musterloesung = '''
+def ist_armstrong(n):
+    ziffern = str(n)
+    return n == sum(int(z) ** len(ziffern) for z in ziffern)
+'''

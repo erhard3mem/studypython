@@ -1,0 +1,32 @@
+id = "zu_roemisch"
+titel = "Römische Zahlen schreiben"
+typ = "code"
+beschreibung = '''
+Schreibe zu_roemisch(n), das eine Zahl von 1 bis 3999 als römische Zahl zurückgibt.
+Beispiel: 1994 -> "MCMXCIV"
+'''
+vorlage = '''
+def zu_roemisch(n):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Eine Tabelle mit Werten von groß nach klein, inklusive 900 (CM), 400 (CD), 90 (XC) usw."
+tests = [
+  { aufruf = "zu_roemisch(1)", erwartet = "\"I\"" },
+  { aufruf = "zu_roemisch(4)", erwartet = "\"IV\"" },
+  { aufruf = "zu_roemisch(9)", erwartet = "\"IX\"" },
+  { aufruf = "zu_roemisch(58)", erwartet = "\"LVIII\"" },
+  { aufruf = "zu_roemisch(1994)", erwartet = "\"MCMXCIV\"" },
+  { aufruf = "zu_roemisch(3999)", erwartet = "\"MMMCMXCIX\"", versteckt = true },
+]
+musterloesung = '''
+def zu_roemisch(n):
+    tabelle = [(1000, "M"), (900, "CM"), (500, "D"), (400, "CD"), (100, "C"), (90, "XC"),
+               (50, "L"), (40, "XL"), (10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I")]
+    ergebnis = ""
+    for wert, zeichen in tabelle:
+        while n >= wert:
+            ergebnis += zeichen
+            n -= wert
+    return ergebnis
+'''

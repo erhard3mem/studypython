@@ -1,0 +1,11 @@
+id = "range_rueckwaerts"
+titel = "range rückwärts"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    print(list(range(5, 0, -2)))
+'''
+optionen = ["[5, 3, 1]", "[5, 3, 1, -1]", "[]", "[4, 2, 0]"]
+richtig = 1
+erklaerung = "Mit negativer Schrittweite zählt range rückwärts. Der Stoppwert 0 ist nicht enthalten."

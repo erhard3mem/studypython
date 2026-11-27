@@ -1,0 +1,29 @@
+id = "flach"
+titel = "Verschachtelte Listen glätten"
+typ = "code"
+beschreibung = '''
+Schreibe flach(liste), das beliebig tief verschachtelte Listen in eine flache Liste umwandelt.
+Beispiel: [1, [2, [3]]] -> [1, 2, 3]
+'''
+vorlage = '''
+def flach(liste):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Rekursion: Ist ein Element selbst eine Liste (isinstance), rufe flach darauf auf."
+tests = [
+  { aufruf = "flach([1, [2, 3], [4, [5]]])", erwartet = "[1, 2, 3, 4, 5]" },
+  { aufruf = "flach([])", erwartet = "[]" },
+  { aufruf = "flach([[[]]])", erwartet = "[]" },
+  { aufruf = "flach([1, [2, [3, [4, [5, [6]]]]]])", erwartet = "[1, 2, 3, 4, 5, 6]", versteckt = true },
+]
+musterloesung = '''
+def flach(liste):
+    ergebnis = []
+    for x in liste:
+        if isinstance(x, list):
+            ergebnis.extend(flach(x))
+        else:
+            ergebnis.append(x)
+    return ergebnis
+'''

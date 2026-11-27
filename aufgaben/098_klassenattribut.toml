@@ -1,0 +1,20 @@
+id = "klassenattribut"
+titel = "Klassenattribut als Liste"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    class Hund:
+        tricks = []
+
+        def __init__(self, name):
+            self.name = name
+
+    a = Hund("Rex")
+    b = Hund("Bello")
+    a.tricks.append("Sitz")
+    print(b.tricks)
+'''
+optionen = ["[]", "['Sitz']", "AttributeError", "None"]
+richtig = 2
+erklaerung = "tricks gehört der Klasse und wird von allen Instanzen geteilt. Lege die Liste in __init__ an: self.tricks = []."

@@ -1,0 +1,33 @@
+id = "caesar"
+titel = "Caesar-Verschlüsselung"
+typ = "code"
+beschreibung = '''
+Schreibe caesar(text, k), das jeden Buchstaben a-z und A-Z um k Stellen im Alphabet verschiebt.
+Groß-/Kleinschreibung bleibt erhalten, andere Zeichen bleiben unverändert.
+k kann negativ oder größer als 26 sein. Nach z kommt wieder a.
+'''
+vorlage = '''
+def caesar(text, k):
+    # Dein Code hier
+    pass
+'''
+hinweis = "ord() und chr() wandeln zwischen Zeichen und Zahl. % 26 sorgt für den Umlauf."
+tests = [
+  { aufruf = "caesar(\"abc\", 1)", erwartet = "\"bcd\"" },
+  { aufruf = "caesar(\"xyz\", 3)", erwartet = "\"abc\"" },
+  { aufruf = "caesar(\"Hallo, Welt!\", 13)", erwartet = "\"Unyyb, Jryg!\"" },
+  { aufruf = "caesar(\"bcd\", -1)", erwartet = "\"abc\"" },
+  { aufruf = "caesar(\"Python\", 52)", erwartet = "\"Python\"", versteckt = true },
+]
+musterloesung = '''
+def caesar(text, k):
+    ergebnis = ""
+    for c in text:
+        if "a" <= c <= "z":
+            ergebnis += chr((ord(c) - ord("a") + k) % 26 + ord("a"))
+        elif "A" <= c <= "Z":
+            ergebnis += chr((ord(c) - ord("A") + k) % 26 + ord("A"))
+        else:
+            ergebnis += c
+    return ergebnis
+'''

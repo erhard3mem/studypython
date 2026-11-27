@@ -1,0 +1,25 @@
+id = "nach_laenge"
+titel = "Wörter nach Länge gruppieren"
+typ = "code"
+beschreibung = '''
+Schreibe nach_laenge_gruppieren(woerter), das ein dict zurückgibt: Länge -> Liste der Wörter
+mit dieser Länge, in der ursprünglichen Reihenfolge.
+'''
+vorlage = '''
+def nach_laenge_gruppieren(woerter):
+    # Dein Code hier
+    pass
+'''
+hinweis = "dict.setdefault(schluessel, []).append(wert)"
+tests = [
+  { aufruf = "nach_laenge_gruppieren([\"hi\", \"du\", \"hallo\"])", erwartet = "{2: [\"hi\", \"du\"], 5: [\"hallo\"]}" },
+  { aufruf = "nach_laenge_gruppieren([])", erwartet = "{}" },
+  { aufruf = "nach_laenge_gruppieren([\"a\", \"bb\", \"c\"])", erwartet = "{1: [\"a\", \"c\"], 2: [\"bb\"]}", versteckt = true },
+]
+musterloesung = '''
+def nach_laenge_gruppieren(woerter):
+    gruppen = {}
+    for w in woerter:
+        gruppen.setdefault(len(w), []).append(w)
+    return gruppen
+'''

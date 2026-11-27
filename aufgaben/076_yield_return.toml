@@ -1,0 +1,16 @@
+id = "yield_return"
+titel = "yield und return"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    def zaehle():
+        yield 1
+        yield 2
+        return 3
+
+    print(list(zaehle()))
+'''
+optionen = ["[1, 2]", "[1, 2, 3]", "3", "[3]"]
+richtig = 1
+erklaerung = "return beendet den Generator. Der Rückgabewert landet nicht in der Liste."

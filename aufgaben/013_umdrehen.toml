@@ -1,0 +1,22 @@
+id = "umdrehen"
+titel = "Text umdrehen"
+typ = "code"
+beschreibung = '''
+Schreibe umdrehen(text), das den Text rückwärts zurückgibt.
+'''
+vorlage = '''
+def umdrehen(text):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Slicing mit negativer Schrittweite."
+tests = [
+  { aufruf = "umdrehen(\"abc\")", erwartet = "\"cba\"" },
+  { aufruf = "umdrehen(\"\")", erwartet = "\"\"" },
+  { aufruf = "umdrehen(\"Hallo Welt\")", erwartet = "\"tleW ollaH\"" },
+  { aufruf = "umdrehen(\"a\")", erwartet = "\"a\"", versteckt = true },
+]
+musterloesung = '''
+def umdrehen(text):
+    return text[::-1]
+'''

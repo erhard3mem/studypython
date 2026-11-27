@@ -1,0 +1,11 @@
+id = "range_schritt"
+titel = "range mit Schrittweite"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    print(list(range(2, 10, 3)))
+'''
+optionen = ["[2, 5, 8]", "[2, 5, 8, 11]", "[3, 6, 9]", "[2, 3, 4]"]
+richtig = 1
+erklaerung = "range(start, stopp, schritt) beginnt bei start und hört vor stopp auf."

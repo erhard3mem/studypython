@@ -1,0 +1,11 @@
+id = "leere_klammern"
+titel = "Leere geschweifte Klammern"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    print(type({}).__name__)
+'''
+optionen = ["set", "dict", "list", "tuple"]
+richtig = 2
+erklaerung = "{} ist ein leeres dict. Eine leere Menge erzeugt man mit set()."

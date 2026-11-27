@@ -1,0 +1,11 @@
+id = "max_key"
+titel = "max mit key"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    print(max(["Apfel", "Kiwi", "Banane"], key=len))
+'''
+optionen = ["Apfel", "Kiwi", "Banane", "6"]
+richtig = 3
+erklaerung = "key=len vergleicht die Längen, zurückgegeben wird aber das Element selbst."

@@ -1,0 +1,12 @@
+id = "dict_iteration"
+titel = "Über ein dict iterieren"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    d = {"a": 1, "b": 2}
+    print([k for k in d])
+'''
+optionen = ["['a', 'b']", "[1, 2]", "[('a', 1), ('b', 2)]", "['a', 1, 'b', 2]"]
+richtig = 1
+erklaerung = "Eine Schleife über ein dict liefert die Schlüssel. Für Paare nimmt man d.items()."

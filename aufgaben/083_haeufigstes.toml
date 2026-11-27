@@ -1,0 +1,30 @@
+id = "haeufigstes"
+titel = "Häufigstes Element"
+typ = "code"
+beschreibung = '''
+Schreibe haeufigstes(liste), das das Element zurückgibt, das am öftesten vorkommt.
+Bei Gleichstand gewinnt das Element, das zuerst in der Liste steht. Die Liste ist nie leer.
+'''
+vorlage = '''
+def haeufigstes(liste):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Zähle zuerst alle Elemente in einem dict und gehe dann die Liste noch einmal durch."
+tests = [
+  { aufruf = "haeufigstes([1, 2, 2, 3])", erwartet = "2" },
+  { aufruf = "haeufigstes([\"a\", \"b\", \"a\", \"b\"])", erwartet = "\"a\"" },
+  { aufruf = "haeufigstes([7])", erwartet = "7" },
+  { aufruf = "haeufigstes([3, 1, 1, 3, 3])", erwartet = "3" },
+  { aufruf = "haeufigstes([2, 1, 3, 1, 2])", erwartet = "2", versteckt = true },
+]
+musterloesung = '''
+def haeufigstes(liste):
+    zaehler = {}
+    for x in liste:
+        zaehler[x] = zaehler.get(x, 0) + 1
+    meiste = max(zaehler.values())
+    for x in liste:
+        if zaehler[x] == meiste:
+            return x
+'''

@@ -1,0 +1,13 @@
+id = "is_gleich"
+titel = "is und =="
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    a = [1]
+    b = [1]
+    print(a == b, a is b)
+'''
+optionen = ["True True", "True False", "False False", "False True"]
+richtig = 2
+erklaerung = "== vergleicht Werte, is prüft, ob es dasselbe Objekt ist. Zwei getrennt erzeugte Listen sind verschiedene Objekte."

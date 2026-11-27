@@ -1,0 +1,26 @@
+id = "von_binaer"
+titel = "Binär nach Dezimal"
+typ = "code"
+beschreibung = '''
+Schreibe von_binaer(s), das einen Binär-String wie "101" in eine Zahl umwandelt.
+Benutze NICHT int(s, 2).
+'''
+vorlage = '''
+def von_binaer(s):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Gehe die Ziffern von links durch: wert = wert * 2 + ziffer."
+tests = [
+  { aufruf = "von_binaer(\"0\")", erwartet = "0" },
+  { aufruf = "von_binaer(\"101\")", erwartet = "5" },
+  { aufruf = "von_binaer(\"11111111\")", erwartet = "255" },
+  { aufruf = "von_binaer(\"1\" + \"0\" * 64)", erwartet = "2**64", versteckt = true },
+]
+musterloesung = '''
+def von_binaer(s):
+    wert = 0
+    for c in s:
+        wert = wert * 2 + (c == "1")
+    return wert
+'''

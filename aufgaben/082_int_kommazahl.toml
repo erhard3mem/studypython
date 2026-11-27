@@ -1,0 +1,11 @@
+id = "int_kommazahl"
+titel = "int() mit Kommazahl-Text"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    print(int("3.5"))
+'''
+optionen = ["3", "3.5", "4", "ValueError"]
+richtig = 4
+erklaerung = "int() kann einen Text mit Dezimalpunkt nicht umwandeln. int(float(\"3.5\")) ergibt 3."

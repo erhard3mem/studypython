@@ -1,0 +1,12 @@
+id = "tupel_ein_element"
+titel = "Tupel mit einem Element"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    t = (5)
+    print(type(t).__name__)
+'''
+optionen = ["tuple", "int", "list", "set"]
+richtig = 2
+erklaerung = "Klammern allein erzeugen kein Tupel. Für ein Tupel mit einem Element braucht man ein Komma: (5,)."

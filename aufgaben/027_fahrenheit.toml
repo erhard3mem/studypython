@@ -1,0 +1,24 @@
+id = "fahrenheit"
+titel = "Celsius in Fahrenheit"
+typ = "code"
+beschreibung = '''
+Schreibe celsius_zu_fahrenheit(c), das eine Temperatur von Celsius in Fahrenheit umrechnet
+und auf eine Nachkommastelle rundet. Formel: F = C * 9 / 5 + 32
+'''
+vorlage = '''
+def celsius_zu_fahrenheit(c):
+    # Dein Code hier
+    pass
+'''
+hinweis = "round(wert, 1) rundet auf eine Nachkommastelle."
+tests = [
+  { aufruf = "celsius_zu_fahrenheit(0)", erwartet = "32.0" },
+  { aufruf = "celsius_zu_fahrenheit(100)", erwartet = "212.0" },
+  { aufruf = "celsius_zu_fahrenheit(-40)", erwartet = "-40.0" },
+  { aufruf = "celsius_zu_fahrenheit(37)", erwartet = "98.6" },
+  { aufruf = "celsius_zu_fahrenheit(36.6)", erwartet = "97.9", versteckt = true },
+]
+musterloesung = '''
+def celsius_zu_fahrenheit(c):
+    return round(c * 9 / 5 + 32, 1)
+'''

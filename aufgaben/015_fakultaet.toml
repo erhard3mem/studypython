@@ -1,0 +1,25 @@
+id = "fakultaet"
+titel = "Fakultät"
+typ = "code"
+beschreibung = '''
+Schreibe fakultaet(n), das n! = 1 * 2 * ... * n zurückgibt. Es gilt 0! = 1.
+'''
+vorlage = '''
+def fakultaet(n):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Eine Schleife von 1 bis n, die ein Produkt aufbaut."
+tests = [
+  { aufruf = "fakultaet(0)", erwartet = "1" },
+  { aufruf = "fakultaet(5)", erwartet = "120" },
+  { aufruf = "fakultaet(10)", erwartet = "3628800" },
+  { aufruf = "fakultaet(20)", erwartet = "2432902008176640000", versteckt = true },
+]
+musterloesung = '''
+def fakultaet(n):
+    ergebnis = 1
+    for i in range(2, n + 1):
+        ergebnis *= i
+    return ergebnis
+'''

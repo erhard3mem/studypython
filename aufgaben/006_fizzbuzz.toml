@@ -1,0 +1,24 @@
+id = "fizzbuzz"
+titel = "FizzBuzz"
+typ = "code"
+beschreibung = '''
+Schreibe eine Funktion fizzbuzz(n), die eine LISTE von Strings für die
+Zahlen 1 bis n zurückgibt:
+  - "Fizz" bei Vielfachen von 3
+  - "Buzz" bei Vielfachen von 5
+  - "FizzBuzz" bei Vielfachen von 3 und 5
+  - sonst die Zahl als String
+
+Beispiel: fizzbuzz(5) -> ["1", "2", "Fizz", "4", "Buzz"]
+'''
+vorlage = '''def fizzbuzz(n):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Prüfe zuerst, ob die Zahl durch 15 teilbar ist (Operator %)."
+tests = [
+  { aufruf = 'fizzbuzz(5)', erwartet = '["1", "2", "Fizz", "4", "Buzz"]' },
+  { aufruf = 'fizzbuzz(15)[-1]', erwartet = '"FizzBuzz"' },
+  { aufruf = 'fizzbuzz(0)', erwartet = '[]' },
+  { aufruf = 'len(fizzbuzz(100))', erwartet = '100', versteckt = true },
+]

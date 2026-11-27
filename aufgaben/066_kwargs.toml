@@ -1,0 +1,14 @@
+id = "kwargs"
+titel = "**kwargs"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    def f(**kw):
+        return sorted(kw)
+
+    print(f(b=1, a=2))
+'''
+optionen = ["['a', 'b']", "[1, 2]", "{'a': 2, 'b': 1}", "['b', 'a']"]
+richtig = 1
+erklaerung = "**kw ist ein dict. sorted() über ein dict sortiert seine Schlüssel."

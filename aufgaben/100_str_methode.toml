@@ -1,0 +1,18 @@
+id = "str_methode"
+titel = "__str__"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    class Punkt:
+        def __init__(self, x, y):
+            self.x, self.y = x, y
+
+        def __str__(self):
+            return f"({self.x}|{self.y})"
+
+    print(Punkt(1, 2))
+'''
+optionen = ["(1|2)", "Punkt(1, 2)", "<__main__.Punkt object>", "(1, 2)"]
+richtig = 1
+erklaerung = "print() ruft str() auf, und das benutzt die Methode __str__."

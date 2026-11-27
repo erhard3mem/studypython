@@ -1,0 +1,12 @@
+id = "dict_get"
+titel = "dict.get"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    d = {"x": 1}
+    print(d.get("y", 0))
+'''
+optionen = ["None", "0", "KeyError", "1"]
+richtig = 2
+erklaerung = "get() liefert den Standardwert (hier 0), wenn der Schlüssel fehlt. d[\"y\"] würde einen KeyError auslösen."

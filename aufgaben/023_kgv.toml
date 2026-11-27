@@ -1,0 +1,25 @@
+id = "kgv"
+titel = "Kleinstes gemeinsames Vielfaches"
+typ = "code"
+beschreibung = '''
+Schreibe kgv(a, b), das das kleinste gemeinsame Vielfache zweier positiver Zahlen zurückgibt.
+'''
+vorlage = '''
+def kgv(a, b):
+    # Dein Code hier
+    pass
+'''
+hinweis = "kgv(a, b) = a * b // ggt(a, b)"
+tests = [
+  { aufruf = "kgv(4, 6)", erwartet = "12" },
+  { aufruf = "kgv(5, 7)", erwartet = "35" },
+  { aufruf = "kgv(12, 12)", erwartet = "12" },
+  { aufruf = "kgv(21, 6)", erwartet = "42", versteckt = true },
+]
+musterloesung = '''
+def kgv(a, b):
+    x, y = a, b
+    while y:
+        x, y = y, x % y
+    return a * b // x
+'''

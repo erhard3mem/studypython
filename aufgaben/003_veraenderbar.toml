@@ -1,0 +1,20 @@
+id = "standardargument"
+titel = "Veränderbares Standardargument"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    def anhaengen(x, liste=[]):
+        liste.append(x)
+        return liste
+
+    anhaengen(1)
+    print(anhaengen(2))
+'''
+optionen = ["[2]", "[1, 2]", "[1]", "TypeError"]
+richtig = 2
+erklaerung = '''
+Der Standardwert [] wird nur EINMAL erzeugt, wenn die Funktion definiert wird.
+Alle Aufrufe ohne zweites Argument teilen sich dieselbe Liste.
+Üblich ist deshalb: def anhaengen(x, liste=None): if liste is None: liste = []
+'''

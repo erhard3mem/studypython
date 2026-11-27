@@ -1,0 +1,11 @@
+id = "zip_kuerzeste"
+titel = "zip mit ungleich langen Folgen"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    print(list(zip([1, 2, 3], "ab")))
+'''
+optionen = ["[(1, 'a'), (2, 'b')]", "[(1, 'a'), (2, 'b'), (3, None)]", "ValueError", "[1, 'a', 2, 'b']"]
+richtig = 1
+erklaerung = "zip hört auf, sobald die kürzeste Folge zu Ende ist."

@@ -1,0 +1,11 @@
+id = "runden"
+titel = "round()"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    print(round(2.5), round(3.5))
+'''
+optionen = ["3 4", "2 4", "2 3", "3 3"]
+richtig = 2
+erklaerung = "Python rundet bei .5 zur nächsten geraden Zahl (Banker's Rounding)."

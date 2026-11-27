@@ -1,0 +1,27 @@
+id = "collatz"
+titel = "Collatz-Folge"
+typ = "code"
+beschreibung = '''
+Schreibe collatz_schritte(n), das zählt, wie viele Schritte es dauert, bis n den Wert 1 erreicht.
+In jedem Schritt gilt: ist n gerade, wird n halbiert, sonst wird n zu 3 * n + 1.
+'''
+vorlage = '''
+def collatz_schritte(n):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Eine while-Schleife, die läuft, solange n != 1."
+tests = [
+  { aufruf = "collatz_schritte(1)", erwartet = "0" },
+  { aufruf = "collatz_schritte(2)", erwartet = "1" },
+  { aufruf = "collatz_schritte(6)", erwartet = "8" },
+  { aufruf = "collatz_schritte(27)", erwartet = "111", versteckt = true },
+]
+musterloesung = '''
+def collatz_schritte(n):
+    schritte = 0
+    while n != 1:
+        n = n // 2 if n % 2 == 0 else 3 * n + 1
+        schritte += 1
+    return schritte
+'''

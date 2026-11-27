@@ -1,0 +1,28 @@
+id = "erste_fehlende"
+titel = "Kleinste fehlende positive Zahl"
+typ = "code"
+beschreibung = '''
+Schreibe erste_fehlende(zahlen), das die kleinste positive ganze Zahl (ab 1) zurückgibt,
+die NICHT in der Liste vorkommt. Ein versteckter Test hat 100 000 Zahlen.
+'''
+vorlage = '''
+def erste_fehlende(zahlen):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Wandle die Liste in ein set um. 'in' auf einem set ist schnell, auf einer Liste langsam."
+tests = [
+  { aufruf = "erste_fehlende([1, 2, 0])", erwartet = "3" },
+  { aufruf = "erste_fehlende([3, 4, -1, 1])", erwartet = "2" },
+  { aufruf = "erste_fehlende([7, 8, 9])", erwartet = "1" },
+  { aufruf = "erste_fehlende([])", erwartet = "1" },
+  { aufruf = "erste_fehlende(list(range(1, 100001)))", erwartet = "100001", versteckt = true },
+]
+musterloesung = '''
+def erste_fehlende(zahlen):
+    vorhanden = set(zahlen)
+    i = 1
+    while i in vorhanden:
+        i += 1
+    return i
+'''

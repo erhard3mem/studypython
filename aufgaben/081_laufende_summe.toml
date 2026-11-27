@@ -1,0 +1,28 @@
+id = "laufende_summe"
+titel = "Laufende Summe"
+typ = "code"
+beschreibung = '''
+Schreibe laufende_summe(zahlen), das eine Liste zurückgibt, in der an Stelle i die Summe
+der ersten i + 1 Zahlen steht. Beispiel: [1, 2, 3] -> [1, 3, 6]
+'''
+vorlage = '''
+def laufende_summe(zahlen):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Führe eine Summe mit und hänge sie nach jeder Zahl an."
+tests = [
+  { aufruf = "laufende_summe([1, 2, 3, 4])", erwartet = "[1, 3, 6, 10]" },
+  { aufruf = "laufende_summe([])", erwartet = "[]" },
+  { aufruf = "laufende_summe([5, -5, 5])", erwartet = "[5, 0, 5]" },
+  { aufruf = "laufende_summe([1] * 5)", erwartet = "[1, 2, 3, 4, 5]", versteckt = true },
+]
+musterloesung = '''
+def laufende_summe(zahlen):
+    summe = 0
+    ergebnis = []
+    for z in zahlen:
+        summe += z
+        ergebnis.append(summe)
+    return ergebnis
+'''

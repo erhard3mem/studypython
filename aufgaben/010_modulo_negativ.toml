@@ -1,0 +1,11 @@
+id = "modulo_negativ"
+titel = "Modulo mit negativen Zahlen"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    print(-7 % 3)
+'''
+optionen = ["-1", "1", "2", "-2"]
+richtig = 3
+erklaerung = "In Python hat das Ergebnis von % das Vorzeichen des Divisors: -7 = 3 * (-3) + 2."

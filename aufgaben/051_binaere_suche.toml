@@ -1,0 +1,33 @@
+id = "binaere_suche"
+titel = "Binäre Suche"
+typ = "code"
+beschreibung = '''
+Schreibe binaere_suche(liste, ziel), das in einer sortierten Liste ohne Duplikate den Index
+von ziel zurückgibt, oder -1, wenn ziel nicht vorkommt. Benutze NICHT liste.index() oder 'in'.
+'''
+vorlage = '''
+def binaere_suche(liste, ziel):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Vergleiche mit dem mittleren Element und suche dann nur in der passenden Hälfte weiter."
+tests = [
+  { aufruf = "binaere_suche([1, 3, 5, 7, 9], 7)", erwartet = "3" },
+  { aufruf = "binaere_suche([1, 3, 5], 4)", erwartet = "-1" },
+  { aufruf = "binaere_suche([], 1)", erwartet = "-1" },
+  { aufruf = "binaere_suche([2], 2)", erwartet = "0" },
+  { aufruf = "binaere_suche(list(range(0, 2_000_000, 2)), 1_999_998)", erwartet = "999999", versteckt = true },
+]
+musterloesung = '''
+def binaere_suche(liste, ziel):
+    links, rechts = 0, len(liste) - 1
+    while links <= rechts:
+        mitte = (links + rechts) // 2
+        if liste[mitte] == ziel:
+            return mitte
+        if liste[mitte] < ziel:
+            links = mitte + 1
+        else:
+            rechts = mitte - 1
+    return -1
+'''

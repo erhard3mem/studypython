@@ -1,0 +1,11 @@
+id = "bool_rechnen"
+titel = "Mit True rechnen"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    print(True + True)
+'''
+optionen = ["2", "True", "TypeError", "1"]
+richtig = 1
+erklaerung = "bool ist eine Unterklasse von int. True verhält sich beim Rechnen wie 1."

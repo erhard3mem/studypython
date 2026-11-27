@@ -1,0 +1,34 @@
+id = "klammern"
+titel = "Klammern prüfen"
+typ = "code"
+beschreibung = '''
+Schreibe klammern_ok(text), das prüft, ob alle Klammern (), [] und {} korrekt geöffnet
+und geschlossen werden. Andere Zeichen werden ignoriert.
+'''
+vorlage = '''
+def klammern_ok(text):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Lege öffnende Klammern auf einen Stapel (Liste) und vergleiche beim Schließen mit dem obersten Element."
+tests = [
+  { aufruf = "klammern_ok(\"()\")", erwartet = "True" },
+  { aufruf = "klammern_ok(\"([]{})\")", erwartet = "True" },
+  { aufruf = "klammern_ok(\"(]\")", erwartet = "False" },
+  { aufruf = "klammern_ok(\"(()\")", erwartet = "False" },
+  { aufruf = "klammern_ok(\"a(b)c\")", erwartet = "True" },
+  { aufruf = "klammern_ok(\"\")", erwartet = "True" },
+  { aufruf = "klammern_ok(\")(\")", erwartet = "False", versteckt = true },
+]
+musterloesung = '''
+def klammern_ok(text):
+    paare = {")": "(", "]": "[", "}": "{"}
+    stapel = []
+    for c in text:
+        if c in "([{":
+            stapel.append(c)
+        elif c in paare:
+            if not stapel or stapel.pop() != paare[c]:
+                return False
+    return not stapel
+'''

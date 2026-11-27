@@ -1,0 +1,19 @@
+id = "summe"
+titel = "Summe einer Liste"
+typ = "code"
+beschreibung = '''
+Schreibe eine Funktion summe(zahlen), die die Summe aller Zahlen
+einer Liste zurückgibt. Benutze dafür NICHT die eingebaute Funktion sum().
+Für eine leere Liste soll 0 herauskommen.
+'''
+vorlage = '''def summe(zahlen):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Starte mit ergebnis = 0 und addiere in einer for-Schleife jede Zahl dazu."
+tests = [
+  { aufruf = 'summe([1, 2, 3])', erwartet = '6' },
+  { aufruf = 'summe([])', erwartet = '0' },
+  { aufruf = 'summe([-5, 5, 10])', erwartet = '10' },
+  { aufruf = 'summe(list(range(1001)))', erwartet = '500500', versteckt = true },
+]

@@ -1,0 +1,27 @@
+id = "rotieren"
+titel = "Liste rotieren"
+typ = "code"
+beschreibung = '''
+Schreibe rotieren(liste, k), das die Liste um k Stellen nach rechts rotiert und als neue Liste zurückgibt.
+k kann größer als die Länge sein. Beispiel: rotieren([1, 2, 3, 4, 5], 2) -> [4, 5, 1, 2, 3]
+'''
+vorlage = '''
+def rotieren(liste, k):
+    # Dein Code hier
+    pass
+'''
+hinweis = "k % len(liste) und Slicing. Pass auf die leere Liste auf."
+tests = [
+  { aufruf = "rotieren([1, 2, 3, 4, 5], 2)", erwartet = "[4, 5, 1, 2, 3]" },
+  { aufruf = "rotieren([1, 2, 3], 0)", erwartet = "[1, 2, 3]" },
+  { aufruf = "rotieren([1, 2, 3], 4)", erwartet = "[3, 1, 2]" },
+  { aufruf = "rotieren([], 3)", erwartet = "[]" },
+  { aufruf = "rotieren([1, 2, 3, 4], 6)", erwartet = "[3, 4, 1, 2]", versteckt = true },
+]
+musterloesung = '''
+def rotieren(liste, k):
+    if not liste:
+        return []
+    k %= len(liste)
+    return liste[-k:] + liste[:-k] if k else liste[:]
+'''

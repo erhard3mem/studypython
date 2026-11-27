@@ -1,0 +1,16 @@
+id = "try_else"
+titel = "try/except/else"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    try:
+        x = int("42")
+    except ValueError:
+        print("Fehler")
+    else:
+        print("ok", x)
+'''
+optionen = ["Fehler", "ok 42", "42", "ok"]
+richtig = 2
+erklaerung = "Der else-Block läuft nur, wenn im try-Block keine Ausnahme aufgetreten ist."

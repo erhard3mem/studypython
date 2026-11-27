@@ -1,0 +1,11 @@
+id = "set_duplikate"
+titel = "Mengen"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    print(len({1, 2, 2, 3, 3, 3}))
+'''
+optionen = ["6", "3", "1", "TypeError"]
+richtig = 2
+erklaerung = "Eine Menge (set) enthält jedes Element nur einmal."

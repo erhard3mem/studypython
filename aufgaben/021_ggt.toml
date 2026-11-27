@@ -1,0 +1,26 @@
+id = "ggt"
+titel = "Größter gemeinsamer Teiler"
+typ = "code"
+beschreibung = '''
+Schreibe ggt(a, b), das den größten gemeinsamen Teiler zweier nicht-negativer Zahlen zurückgibt.
+Benutze NICHT math.gcd.
+'''
+vorlage = '''
+def ggt(a, b):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Euklidischer Algorithmus: ggt(a, b) = ggt(b, a % b), bis b gleich 0 ist."
+tests = [
+  { aufruf = "ggt(12, 18)", erwartet = "6" },
+  { aufruf = "ggt(17, 5)", erwartet = "1" },
+  { aufruf = "ggt(0, 7)", erwartet = "7" },
+  { aufruf = "ggt(100, 75)", erwartet = "25" },
+  { aufruf = "ggt(2**40 * 3, 2**35 * 9)", erwartet = "2**35 * 3", versteckt = true },
+]
+musterloesung = '''
+def ggt(a, b):
+    while b:
+        a, b = b, a % b
+    return a
+'''

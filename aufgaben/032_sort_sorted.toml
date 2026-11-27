@@ -1,0 +1,12 @@
+id = "sort_sorted"
+titel = "sort() und sorted()"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    z = [3, 1, 2]
+    print(sorted(z), z)
+'''
+optionen = ["[1, 2, 3] [1, 2, 3]", "[1, 2, 3] [3, 1, 2]", "None [1, 2, 3]", "[3, 1, 2] [1, 2, 3]"]
+richtig = 2
+erklaerung = "sorted() gibt eine neue sortierte Liste zurück und lässt das Original unverändert. z.sort() würde z selbst sortieren."

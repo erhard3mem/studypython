@@ -1,0 +1,12 @@
+id = "dict_doppelter_schluessel"
+titel = "Doppelte Schlüssel"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    d = {"a": 1, "b": 2, "a": 3}
+    print(len(d), d["a"])
+'''
+optionen = ["3 1", "2 1", "2 3", "KeyError"]
+richtig = 3
+erklaerung = "Ein Schlüssel kommt in einem dict nur einmal vor. Der spätere Wert überschreibt den früheren."

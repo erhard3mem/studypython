@@ -1,0 +1,11 @@
+id = "sortieren_gross_klein"
+titel = "Groß- und Kleinbuchstaben sortieren"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    print(sorted(["b", "A", "a", "B"]))
+'''
+optionen = ["['a', 'A', 'b', 'B']", "['A', 'B', 'a', 'b']", "['A', 'a', 'B', 'b']", "['b', 'a', 'B', 'A']"]
+richtig = 2
+erklaerung = "Strings werden nach Unicode-Codes sortiert. Alle Großbuchstaben kommen vor den Kleinbuchstaben. Mit key=str.lower sortiert man ohne Rücksicht darauf."

@@ -1,0 +1,54 @@
+id = "stapel"
+titel = "Klasse: Stapel"
+typ = "code"
+beschreibung = '''
+Schreibe eine Klasse Stapel (Stack) mit diesen Methoden:
+  push(wert)  legt wert oben auf den Stapel
+  pop()       entfernt das oberste Element und gibt es zurück
+  oben()      gibt das oberste Element zurück, ohne es zu entfernen
+  groesse()   gibt die Anzahl der Elemente zurück
+pop() und oben() geben bei einem leeren Stapel None zurück.
+Zwei Stapel dürfen sich ihre Elemente nicht teilen.
+'''
+vorlage = '''
+class Stapel:
+    def __init__(self):
+        pass
+
+    def push(self, wert):
+        pass
+
+    def pop(self):
+        pass
+
+    def oben(self):
+        pass
+
+    def groesse(self):
+        pass
+'''
+hinweis = "Speichere die Elemente in einer Liste, die du in __init__ als self.elemente anlegst."
+tests = [
+  { aufruf = "[s := Stapel(), s.push(1), s.push(2), s.pop()][-1]", erwartet = "2" },
+  { aufruf = "[s := Stapel(), s.push(1), s.push(2), s.pop(), s.oben()][-1]", erwartet = "1" },
+  { aufruf = "[s := Stapel(), s.push(\"a\"), s.push(\"b\"), s.groesse()][-1]", erwartet = "2" },
+  { aufruf = "Stapel().pop()", erwartet = "None" },
+  { aufruf = "[a := Stapel(), b := Stapel(), a.push(1), b.groesse()][-1]", erwartet = "0", versteckt = true },
+]
+musterloesung = '''
+class Stapel:
+    def __init__(self):
+        self.elemente = []
+
+    def push(self, wert):
+        self.elemente.append(wert)
+
+    def pop(self):
+        return self.elemente.pop() if self.elemente else None
+
+    def oben(self):
+        return self.elemente[-1] if self.elemente else None
+
+    def groesse(self):
+        return len(self.elemente)
+'''

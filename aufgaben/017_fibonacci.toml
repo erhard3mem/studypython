@@ -1,0 +1,29 @@
+id = "fibonacci"
+titel = "Fibonacci-Zahlen"
+typ = "code"
+beschreibung = '''
+Schreibe fibonacci(n), das die n-te Fibonacci-Zahl zurückgibt.
+fibonacci(0) = 0, fibonacci(1) = 1, danach ist jede Zahl die Summe der beiden vorherigen.
+
+Achtung: Ein versteckter Test verwendet ein großes n. Die einfache rekursive Lösung ist dafür zu langsam.
+'''
+vorlage = '''
+def fibonacci(n):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Merke dir nur die letzten beiden Zahlen und gehe in einer Schleife vorwärts."
+tests = [
+  { aufruf = "fibonacci(0)", erwartet = "0" },
+  { aufruf = "fibonacci(1)", erwartet = "1" },
+  { aufruf = "fibonacci(10)", erwartet = "55" },
+  { aufruf = "fibonacci(30)", erwartet = "832040" },
+  { aufruf = "fibonacci(90)", erwartet = "2880067194370816120", versteckt = true },
+]
+musterloesung = '''
+def fibonacci(n):
+    a, b = 0, 1
+    for _ in range(n):
+        a, b = b, a + b
+    return a
+'''

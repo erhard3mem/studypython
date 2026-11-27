@@ -1,0 +1,11 @@
+id = "strip_split"
+titel = "strip und split"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    print("  Hallo Welt  ".strip().split())
+'''
+optionen = ["['Hallo', 'Welt']", "['  Hallo', 'Welt  ']", "Hallo Welt", "['Hallo Welt']"]
+richtig = 1
+erklaerung = "strip() entfernt Leerzeichen am Rand, split() ohne Argument trennt an beliebigen Leerräumen."

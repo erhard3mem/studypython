@@ -1,0 +1,24 @@
+id = "schaltjahr"
+titel = "Schaltjahr"
+typ = "code"
+beschreibung = '''
+Schreibe ist_schaltjahr(jahr). Ein Jahr ist ein Schaltjahr, wenn es durch 4 teilbar ist,
+außer es ist durch 100 teilbar. Durch 400 teilbare Jahre sind aber wieder Schaltjahre.
+'''
+vorlage = '''
+def ist_schaltjahr(jahr):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Kombiniere die drei Bedingungen mit and und or."
+tests = [
+  { aufruf = "ist_schaltjahr(2024)", erwartet = "True" },
+  { aufruf = "ist_schaltjahr(2023)", erwartet = "False" },
+  { aufruf = "ist_schaltjahr(1900)", erwartet = "False" },
+  { aufruf = "ist_schaltjahr(2000)", erwartet = "True" },
+  { aufruf = "ist_schaltjahr(2100)", erwartet = "False", versteckt = true },
+]
+musterloesung = '''
+def ist_schaltjahr(jahr):
+    return jahr % 4 == 0 and (jahr % 100 != 0 or jahr % 400 == 0)
+'''

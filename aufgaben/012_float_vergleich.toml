@@ -1,0 +1,11 @@
+id = "float_vergleich"
+titel = "Kommazahlen vergleichen"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    print(0.1 + 0.2 == 0.3)
+'''
+optionen = ["True", "False", "TypeError"]
+richtig = 2
+erklaerung = "0.1 und 0.2 sind binär nicht exakt darstellbar. 0.1 + 0.2 ergibt 0.30000000000000004. Vergleiche Kommazahlen mit math.isclose()."

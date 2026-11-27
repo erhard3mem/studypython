@@ -1,0 +1,24 @@
+id = "laengstes_wort"
+titel = "Längstes Wort"
+typ = "code"
+beschreibung = '''
+Schreibe laengstes_wort(text), das das längste Wort zurückgibt. Bei Gleichstand das erste.
+Für einen leeren Text kommt "" heraus.
+'''
+vorlage = '''
+def laengstes_wort(text):
+    # Dein Code hier
+    pass
+'''
+hinweis = "max() mit key=len liefert bei Gleichstand das erste Element."
+tests = [
+  { aufruf = "laengstes_wort(\"Ich mag Python sehr\")", erwartet = "\"Python\"" },
+  { aufruf = "laengstes_wort(\"ab cd\")", erwartet = "\"ab\"" },
+  { aufruf = "laengstes_wort(\"\")", erwartet = "\"\"" },
+  { aufruf = "laengstes_wort(\"eins drei vier fuenf\")", erwartet = "\"fuenf\"", versteckt = true },
+]
+musterloesung = '''
+def laengstes_wort(text):
+    woerter = text.split()
+    return max(woerter, key=len) if woerter else ""
+'''

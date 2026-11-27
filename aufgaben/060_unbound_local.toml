@@ -1,0 +1,17 @@
+id = "unbound_local"
+titel = "Globale Variable verändern"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    zaehler = 0
+
+    def erhoehe():
+        zaehler += 1
+
+    erhoehe()
+    print(zaehler)
+'''
+optionen = ["1", "0", "UnboundLocalError", "NameError"]
+richtig = 3
+erklaerung = "Durch die Zuweisung ist zaehler in der Funktion lokal, wird aber vor der Zuweisung gelesen. Abhilfe: global zaehler, oder besser einen Rückgabewert verwenden."

@@ -1,0 +1,26 @@
+id = "digitale_wurzel"
+titel = "Digitale Wurzel"
+typ = "code"
+beschreibung = '''
+Schreibe digitale_wurzel(n), das so lange die Quersumme bildet, bis nur noch eine Ziffer übrig ist.
+Beispiel: 942 -> 15 -> 6
+'''
+vorlage = '''
+def digitale_wurzel(n):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Wiederhole die Quersumme, solange n >= 10."
+tests = [
+  { aufruf = "digitale_wurzel(16)", erwartet = "7" },
+  { aufruf = "digitale_wurzel(942)", erwartet = "6" },
+  { aufruf = "digitale_wurzel(0)", erwartet = "0" },
+  { aufruf = "digitale_wurzel(132189)", erwartet = "6" },
+  { aufruf = "digitale_wurzel(493193)", erwartet = "2", versteckt = true },
+]
+musterloesung = '''
+def digitale_wurzel(n):
+    while n >= 10:
+        n = sum(int(z) for z in str(n))
+    return n
+'''

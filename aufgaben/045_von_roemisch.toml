@@ -1,0 +1,31 @@
+id = "von_roemisch"
+titel = "Römische Zahlen lesen"
+typ = "code"
+beschreibung = '''
+Schreibe von_roemisch(s), das eine römische Zahl in eine ganze Zahl umwandelt.
+Beispiel: "MCMXCIV" -> 1994
+'''
+vorlage = '''
+def von_roemisch(s):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Steht ein kleineres Zeichen vor einem größeren, wird es abgezogen."
+tests = [
+  { aufruf = "von_roemisch(\"III\")", erwartet = "3" },
+  { aufruf = "von_roemisch(\"IV\")", erwartet = "4" },
+  { aufruf = "von_roemisch(\"XLII\")", erwartet = "42" },
+  { aufruf = "von_roemisch(\"MCMXCIV\")", erwartet = "1994" },
+  { aufruf = "von_roemisch(\"MMMCMXCIX\")", erwartet = "3999", versteckt = true },
+]
+musterloesung = '''
+def von_roemisch(s):
+    werte = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100, "D": 500, "M": 1000}
+    summe = 0
+    for i, c in enumerate(s):
+        if i + 1 < len(s) and werte[c] < werte[s[i + 1]]:
+            summe -= werte[c]
+        else:
+            summe += werte[c]
+    return summe
+'''

@@ -1,0 +1,12 @@
+id = "slicing"
+titel = "String-Slicing"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    s = "Python"
+    print(s[1:4])
+'''
+optionen = ["Pyt", "yth", "ytho", "ython"]
+richtig = 2
+erklaerung = "s[1:4] nimmt die Indizes 1, 2 und 3. Das Ende ist nie enthalten."

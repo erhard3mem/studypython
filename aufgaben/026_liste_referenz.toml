@@ -1,0 +1,14 @@
+id = "liste_referenz"
+titel = "Zwei Namen, eine Liste"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    a = [1, 2]
+    b = a
+    b.append(3)
+    print(a)
+'''
+optionen = ["[1, 2]", "[1, 2, 3]", "[3]", "None"]
+richtig = 2
+erklaerung = "b = a kopiert die Liste nicht. a und b zeigen auf dasselbe Objekt."

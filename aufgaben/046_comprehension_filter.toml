@@ -1,0 +1,11 @@
+id = "comprehension_filter"
+titel = "List Comprehension mit if"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    print([x * x for x in range(5) if x % 2 == 0])
+'''
+optionen = ["[0, 4, 16]", "[1, 9]", "[0, 1, 4, 9, 16]", "[4, 16]"]
+richtig = 1
+erklaerung = "Nur die geraden x (0, 2, 4) werden quadriert."

@@ -1,0 +1,11 @@
+id = "schrittweite"
+titel = "Slicing mit Schrittweite"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    print("abcdef"[::2])
+'''
+optionen = ["ace", "bdf", "ab", "fedcba"]
+richtig = 1
+erklaerung = "[::2] nimmt jedes zweite Zeichen, beginnend bei Index 0."

@@ -1,0 +1,29 @@
+id = "als_binaer"
+titel = "Dezimal nach Binär"
+typ = "code"
+beschreibung = '''
+Schreibe als_binaer(n), das eine nicht-negative Zahl als Binär-String zurückgibt.
+Benutze NICHT bin() oder format().
+'''
+vorlage = '''
+def als_binaer(n):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Teile wiederholt durch 2 und sammle die Reste. Achte auf n = 0."
+tests = [
+  { aufruf = "als_binaer(0)", erwartet = "\"0\"" },
+  { aufruf = "als_binaer(5)", erwartet = "\"101\"" },
+  { aufruf = "als_binaer(255)", erwartet = "\"11111111\"" },
+  { aufruf = "als_binaer(1024)", erwartet = "\"10000000000\"", versteckt = true },
+]
+musterloesung = '''
+def als_binaer(n):
+    if n == 0:
+        return "0"
+    ziffern = ""
+    while n:
+        ziffern = str(n % 2) + ziffern
+        n //= 2
+    return ziffern
+'''

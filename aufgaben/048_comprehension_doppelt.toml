@@ -1,0 +1,11 @@
+id = "comprehension_doppelt"
+titel = "Verschachtelte Comprehension"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    print([(x, y) for x in range(2) for y in range(2)])
+'''
+optionen = ["[(0, 0), (0, 1), (1, 0), (1, 1)]", "[(0, 0), (1, 1)]", "[(0, 0), (1, 0), (0, 1), (1, 1)]", "[[0, 1], [0, 1]]"]
+richtig = 1
+erklaerung = "Die for-Teile werden wie verschachtelte Schleifen gelesen: die erste ist die äußere."

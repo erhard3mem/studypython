@@ -1,0 +1,12 @@
+id = "fstring_format"
+titel = "f-String-Format"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    pi = 3.14159
+    print(f"{pi:.2f}")
+'''
+optionen = ["3.14", "3.1", "3.14159", "3.15"]
+richtig = 1
+erklaerung = ":.2f gibt die Zahl mit zwei Nachkommastellen aus (gerundet)."

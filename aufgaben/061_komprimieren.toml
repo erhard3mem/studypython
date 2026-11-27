@@ -1,0 +1,31 @@
+id = "komprimieren"
+titel = "Text komprimieren"
+typ = "code"
+beschreibung = '''
+Schreibe komprimieren(text), das gleiche aufeinanderfolgende Zeichen durch Zeichen und Anzahl ersetzt.
+Beispiel: "aaabcc" -> "a3b1c2"
+'''
+vorlage = '''
+def komprimieren(text):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Zähle, wie oft das aktuelle Zeichen hintereinander vorkommt, und schreibe es aus, wenn ein anderes Zeichen kommt."
+tests = [
+  { aufruf = "komprimieren(\"aaabcc\")", erwartet = "\"a3b1c2\"" },
+  { aufruf = "komprimieren(\"\")", erwartet = "\"\"" },
+  { aufruf = "komprimieren(\"abc\")", erwartet = "\"a1b1c1\"" },
+  { aufruf = "komprimieren(\"zzzzzzzzzzzz\")", erwartet = "\"z12\"", versteckt = true },
+]
+musterloesung = '''
+def komprimieren(text):
+    ergebnis = ""
+    i = 0
+    while i < len(text):
+        j = i
+        while j < len(text) and text[j] == text[i]:
+            j += 1
+        ergebnis += text[i] + str(j - i)
+        i = j
+    return ergebnis
+'''

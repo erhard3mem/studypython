@@ -1,0 +1,11 @@
+id = "ganzzahldivision"
+titel = "Ganzzahldivision"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    print(7 // 2, -7 // 2)
+'''
+optionen = ["3 -3", "3 -4", "3.5 -3.5", "4 -4"]
+richtig = 2
+erklaerung = "// rundet immer nach unten (Richtung minus unendlich), nicht Richtung null. -3.5 wird daher zu -4."

@@ -1,0 +1,26 @@
+id = "zeit_formatieren"
+titel = "Sekunden formatieren"
+typ = "code"
+beschreibung = '''
+Schreibe zeit_formatieren(sekunden), das eine Anzahl Sekunden als "HH:MM:SS" zurückgibt.
+Stunden, Minuten und Sekunden haben mindestens zwei Stellen. Stunden können über 99 gehen.
+'''
+vorlage = '''
+def zeit_formatieren(sekunden):
+    # Dein Code hier
+    pass
+'''
+hinweis = "divmod(sekunden, 60) liefert Ganzzahl und Rest. f\"{x:02d}\" füllt mit Nullen auf."
+tests = [
+  { aufruf = "zeit_formatieren(0)", erwartet = "\"00:00:00\"" },
+  { aufruf = "zeit_formatieren(59)", erwartet = "\"00:00:59\"" },
+  { aufruf = "zeit_formatieren(3661)", erwartet = "\"01:01:01\"" },
+  { aufruf = "zeit_formatieren(86399)", erwartet = "\"23:59:59\"" },
+  { aufruf = "zeit_formatieren(360000)", erwartet = "\"100:00:00\"", versteckt = true },
+]
+musterloesung = '''
+def zeit_formatieren(sekunden):
+    minuten, s = divmod(sekunden, 60)
+    h, m = divmod(minuten, 60)
+    return f"{h:02d}:{m:02d}:{s:02d}"
+'''

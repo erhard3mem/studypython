@@ -1,0 +1,23 @@
+id = "pangramm"
+titel = "Pangramm erkennen"
+typ = "code"
+beschreibung = '''
+Schreibe ist_pangramm(text), das True zurückgibt, wenn jeder Buchstabe von a bis z mindestens
+einmal vorkommt (Groß-/Kleinschreibung egal).
+'''
+vorlage = '''
+def ist_pangramm(text):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Das Modul string hat string.ascii_lowercase. Mengen lassen sich mit <= vergleichen."
+tests = [
+  { aufruf = "ist_pangramm(\"The quick brown fox jumps over the lazy dog\")", erwartet = "True" },
+  { aufruf = "ist_pangramm(\"Hallo Welt\")", erwartet = "False" },
+  { aufruf = "ist_pangramm(\"\")", erwartet = "False" },
+  { aufruf = "ist_pangramm(\"Franz jagt im komplett verwahrlosten Taxi quer durch Bayern\")", erwartet = "True", versteckt = true },
+]
+musterloesung = '''
+def ist_pangramm(text):
+    return set("abcdefghijklmnopqrstuvwxyz") <= set(text.lower())
+'''

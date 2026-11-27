@@ -1,0 +1,14 @@
+id = "liste_kopie"
+titel = "Liste kopieren"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    a = [1, 2]
+    b = a[:]
+    b.append(3)
+    print(a)
+'''
+optionen = ["[1, 2]", "[1, 2, 3]", "[3]", "None"]
+richtig = 1
+erklaerung = "a[:] erzeugt eine (flache) Kopie. Änderungen an b betreffen a nicht."

@@ -1,0 +1,12 @@
+id = "append_none"
+titel = "Rückgabewert von append"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    x = [1, 2].append(3)
+    print(x)
+'''
+optionen = ["[1, 2, 3]", "None", "3", "AttributeError"]
+richtig = 2
+erklaerung = "append() verändert die Liste direkt und gibt None zurück."

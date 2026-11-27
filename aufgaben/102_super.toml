@@ -1,0 +1,19 @@
+id = "super"
+titel = "super()"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    class A:
+        def gruss(self):
+            return "A"
+
+    class B(A):
+        def gruss(self):
+            return "B" + super().gruss()
+
+    print(B().gruss())
+'''
+optionen = ["B", "A", "BA", "AB"]
+richtig = 3
+erklaerung = "super().gruss() ruft die Methode der Elternklasse A auf."

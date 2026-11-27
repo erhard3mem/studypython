@@ -1,0 +1,25 @@
+id = "anagramm"
+titel = "Anagramme erkennen"
+typ = "code"
+beschreibung = '''
+Schreibe ist_anagramm(a, b), das True zurückgibt, wenn beide Texte aus genau denselben Buchstaben bestehen.
+Groß- und Kleinschreibung und Leerzeichen werden ignoriert.
+'''
+vorlage = '''
+def ist_anagramm(a, b):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Vergleiche die sortierten Buchstaben."
+tests = [
+  { aufruf = "ist_anagramm(\"Listen\", \"Silent\")", erwartet = "True" },
+  { aufruf = "ist_anagramm(\"Hallo\", \"Hallu\")", erwartet = "False" },
+  { aufruf = "ist_anagramm(\"Dormitory\", \"Dirty room\")", erwartet = "True" },
+  { aufruf = "ist_anagramm(\"abc\", \"abcc\")", erwartet = "False", versteckt = true },
+]
+musterloesung = '''
+def ist_anagramm(a, b):
+    def normal(s):
+        return sorted(s.lower().replace(" ", ""))
+    return normal(a) == normal(b)
+'''

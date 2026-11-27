@@ -1,0 +1,17 @@
+id = "finally"
+titel = "try und finally"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    def f():
+        try:
+            return "try"
+        finally:
+            print("finally", end=" ")
+
+    print(f())
+'''
+optionen = ["try", "finally try", "try finally", "finally"]
+richtig = 2
+erklaerung = "finally läuft immer, auch nach return, und zwar bevor die Funktion wirklich zurückkehrt. Danach gibt das äußere print den Rückgabewert aus."

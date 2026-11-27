@@ -1,0 +1,11 @@
+id = "string_mal"
+titel = "String mal Zahl"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    print("ab" * 3)
+'''
+optionen = ["ababab", "ab3", "TypeError", "aabbab"]
+richtig = 1
+erklaerung = "Ein String mal eine ganze Zahl wiederholt den String."

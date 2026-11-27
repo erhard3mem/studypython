@@ -1,0 +1,23 @@
+id = "vokale"
+titel = "Vokale zählen"
+typ = "code"
+beschreibung = '''
+Schreibe zaehle_vokale(text), das zählt, wie viele Vokale (a, e, i, o, u) im Text vorkommen.
+Groß- und Kleinschreibung spielt keine Rolle.
+'''
+vorlage = '''
+def zaehle_vokale(text):
+    # Dein Code hier
+    pass
+'''
+hinweis = "text.lower() und der Operator in helfen."
+tests = [
+  { aufruf = "zaehle_vokale('Hallo Welt')", erwartet = "3" },
+  { aufruf = "zaehle_vokale('xyz')", erwartet = "0" },
+  { aufruf = "zaehle_vokale('AEIOU aeiou')", erwartet = "10" },
+  { aufruf = "zaehle_vokale('')", erwartet = "0", versteckt = true },
+]
+musterloesung = '''
+def zaehle_vokale(text):
+    return sum(1 for c in text.lower() if c in "aeiou")
+'''

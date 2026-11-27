@@ -1,0 +1,17 @@
+id = "lokale_variable"
+titel = "Lokale Variable"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    x = 10
+
+    def f():
+        x = 5
+
+    f()
+    print(x)
+'''
+optionen = ["5", "10", "None", "NameError"]
+richtig = 2
+erklaerung = "x = 5 in der Funktion erzeugt eine neue lokale Variable. Die globale bleibt 10."

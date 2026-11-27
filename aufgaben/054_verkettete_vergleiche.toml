@@ -1,0 +1,11 @@
+id = "verkettete_vergleiche"
+titel = "Verkettete Vergleiche"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    print(1 < 3 > 2)
+'''
+optionen = ["True", "False", "SyntaxError", "TypeError"]
+richtig = 1
+erklaerung = "1 < 3 > 2 bedeutet (1 < 3) and (3 > 2)."

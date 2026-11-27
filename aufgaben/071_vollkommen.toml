@@ -1,0 +1,24 @@
+id = "vollkommen"
+titel = "Vollkommene Zahlen"
+typ = "code"
+beschreibung = '''
+Schreibe ist_vollkommen(n), das True zurückgibt, wenn n gleich der Summe seiner echten Teiler ist
+(alle Teiler außer n selbst). Beispiel: 6 = 1 + 2 + 3.
+'''
+vorlage = '''
+def ist_vollkommen(n):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Summiere alle i von 1 bis n - 1 mit n % i == 0."
+tests = [
+  { aufruf = "ist_vollkommen(6)", erwartet = "True" },
+  { aufruf = "ist_vollkommen(28)", erwartet = "True" },
+  { aufruf = "ist_vollkommen(12)", erwartet = "False" },
+  { aufruf = "ist_vollkommen(1)", erwartet = "False" },
+  { aufruf = "ist_vollkommen(8128)", erwartet = "True", versteckt = true },
+]
+musterloesung = '''
+def ist_vollkommen(n):
+    return n > 1 and sum(i for i in range(1, n) if n % i == 0) == n
+'''

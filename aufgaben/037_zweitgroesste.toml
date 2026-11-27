@@ -1,0 +1,23 @@
+id = "zweitgroesste"
+titel = "Zweitgrößte Zahl"
+typ = "code"
+beschreibung = '''
+Schreibe zweite_groesste(zahlen), das die zweitgrößte VERSCHIEDENE Zahl zurückgibt.
+Die Liste enthält immer mindestens zwei verschiedene Werte.
+'''
+vorlage = '''
+def zweite_groesste(zahlen):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Doppelte Werte zählen nur einmal. Ein set hilft."
+tests = [
+  { aufruf = "zweite_groesste([1, 5, 3])", erwartet = "3" },
+  { aufruf = "zweite_groesste([5, 5, 4])", erwartet = "4" },
+  { aufruf = "zweite_groesste([-1, -2])", erwartet = "-2" },
+  { aufruf = "zweite_groesste([7, 7, 7, 1])", erwartet = "1", versteckt = true },
+]
+musterloesung = '''
+def zweite_groesste(zahlen):
+    return sorted(set(zahlen))[-2]
+'''

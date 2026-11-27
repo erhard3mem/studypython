@@ -1,0 +1,22 @@
+id = "palindrom"
+titel = "Palindrom erkennen"
+typ = "code"
+beschreibung = '''
+Schreibe eine Funktion ist_palindrom(text), die True zurückgibt, wenn der
+Text vorwärts und rückwärts gleich gelesen wird, sonst False.
+Groß- und Kleinschreibung sowie Leerzeichen sollen ignoriert werden.
+
+Beispiel: ist_palindrom("Anna") -> True, ist_palindrom("Ein Esel") -> False
+'''
+vorlage = '''def ist_palindrom(text):
+    # Dein Code hier
+    pass
+'''
+hinweis = "text.lower(), text.replace(' ', '') und Slicing mit [::-1] helfen."
+tests = [
+  { aufruf = 'ist_palindrom("Anna")', erwartet = 'True' },
+  { aufruf = 'ist_palindrom("Python")', erwartet = 'False' },
+  { aufruf = 'ist_palindrom("Erika feuert nur untreue Fakire")', erwartet = 'True' },
+  { aufruf = 'ist_palindrom("")', erwartet = 'True' },
+  { aufruf = 'ist_palindrom("Ab")', erwartet = 'False', versteckt = true },
+]

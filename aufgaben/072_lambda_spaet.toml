@@ -1,0 +1,12 @@
+id = "lambda_spaet"
+titel = "Lambdas in einer Schleife"
+typ = "auswahl"
+frage = '''
+Was gibt dieser Code aus?
+
+    funktionen = [lambda: i for i in range(3)]
+    print([f() for f in funktionen])
+'''
+optionen = ["[0, 1, 2]", "[2, 2, 2]", "[0, 0, 0]", "NameError"]
+richtig = 2
+erklaerung = "Die Lambdas merken sich die Variable i, nicht ihren Wert. Beim Aufruf ist i bereits 2. Abhilfe: lambda i=i: i."

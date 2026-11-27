@@ -1,0 +1,26 @@
+id = "pascal"
+titel = "Pascalsches Dreieck"
+typ = "code"
+beschreibung = '''
+Schreibe pascal_zeile(n), das die n-te Zeile des Pascalschen Dreiecks zurückgibt (Zählung ab 0).
+Beispiel: pascal_zeile(4) -> [1, 4, 6, 4, 1]
+'''
+vorlage = '''
+def pascal_zeile(n):
+    # Dein Code hier
+    pass
+'''
+hinweis = "Jede Zeile entsteht aus der vorherigen: Nachbarn addieren, vorne und hinten eine 1."
+tests = [
+  { aufruf = "pascal_zeile(0)", erwartet = "[1]" },
+  { aufruf = "pascal_zeile(1)", erwartet = "[1, 1]" },
+  { aufruf = "pascal_zeile(4)", erwartet = "[1, 4, 6, 4, 1]" },
+  { aufruf = "pascal_zeile(6)", erwartet = "[1, 6, 15, 20, 15, 6, 1]", versteckt = true },
+]
+musterloesung = '''
+def pascal_zeile(n):
+    zeile = [1]
+    for _ in range(n):
+        zeile = [1] + [zeile[i] + zeile[i + 1] for i in range(len(zeile) - 1)] + [1]
+    return zeile
+'''
